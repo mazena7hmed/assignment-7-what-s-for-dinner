@@ -1,0 +1,342 @@
+/* Base Styles */
+body {
+    background-color: #FFF9EA;
+}
+
+.color-gray {
+    color: oklch(0.551 0.027 264.364);
+}
+
+.fs-14 {
+    font-size: 12px;
+}
+
+.fs-10 {
+    font-size: 10px;
+}
+
+.bg-orange {
+    background-color: oklch(89.987% 0.07619 70.421 / 0.48);
+}
+
+.color-orange {
+    color: oklch(0.646 0.222 41.116);
+}
+
+.box-sh {
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+/* Navbar Section */
+.main-nav {
+    border-bottom: 1px solid oklch(0.89 0.05 70 / 0.5);
+}
+
+.nav-inner {
+    width: 850px;
+}
+
+.main-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    color: white;
+    background: linear-gradient(to right bottom, oklch(0.705 0.213 47.604) 0%, oklch(0.637 0.237 25.331) 100%);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+
+}
+
+.nav-icons i {
+    color: oklch(0.373 0.034 259.733);
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.nav-icons i:hover {
+    color: oklch(0.646 0.222 41.116);
+}
+
+.img-navbar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid oklch(0.837 0.128 66.29);
+}
+
+/* Recipe Container Section */
+.recipe-container {
+    width: 850px;
+    height: 550px;
+    overflow: hidden;
+}
+
+/* Recipe Photo Section */
+.recipe-photo {
+    width: 40%;
+    height: 100%;
+}
+
+.recipe-photo img {
+    object-fit: cover;
+}
+
+.rate {
+    top: 20px;
+    left: 20px;
+    font-size: 12px;
+}
+
+.rate i {
+    color: gold;
+}
+
+.recipe-info {
+    left: 15px;
+    right: 15px;
+    bottom: 24px;
+}
+
+.Prep-Time i {
+    color: oklch(0.705 0.213 47.604);
+}
+
+.Cook-Time i {
+    color: oklch(0.637 0.237 25.331);
+}
+
+.Servings i {
+    color: oklch(0.623 0.214 259.815);
+}
+
+/* Recipe Details Section */
+.recipe-details {
+    width: 60%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+
+.recipe-details > * {
+    flex-shrink: 0;
+}
+
+/* Ingredients & Instructions Scroll */
+.tab-content > .tab-y-scroll {
+    max-height: 260px;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+/* Scrollbar Style */
+.recipe-details::-webkit-scrollbar,
+.tab-y-scroll::-webkit-scrollbar {
+    width: 8px;
+}
+
+.recipe-details::-webkit-scrollbar-track,
+.tab-y-scroll::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.recipe-details::-webkit-scrollbar-thumb,
+.tab-y-scroll::-webkit-scrollbar-thumb {
+    background: #fecdd3;
+    border-radius: 999px;
+}
+
+.recipe-details::-webkit-scrollbar-thumb:hover,
+.tab-y-scroll::-webkit-scrollbar-thumb:hover {
+    background: #a94a4a;
+}
+
+/* Firefox */
+@supports not selector(::-webkit-scrollbar) {
+    .recipe-details,
+    .tab-y-scroll {
+        scrollbar-width: thin;
+        scrollbar-color: #fecdd3 transparent;
+    }
+
+    .recipe-details:hover,
+    .tab-y-scroll:hover {
+        scrollbar-color: #a94a4a transparent;
+    }
+}
+
+.difficulty {
+    color: oklch(0.527 0.154 150.069);
+    background-color: oklch(0.962 0.044 156.743);
+}
+
+.category {
+    color: oklch(0.488 0.243 264.376);
+    background-color: oklch(0.932 0.032 255.585);
+}
+
+.icon-heder {
+    width: 30px;
+    height: 30px;
+    background-color: oklch(89.987% 0.07619 70.421 / 0.278);
+    cursor: pointer;
+}
+
+.icon-heder:hover {
+    background-color: oklch(89.987% 0.07619 70.421);
+}
+
+/* Time Warning Section */
+.time-warning {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px;
+    background-color: #fef2f2;
+    border-left: 4px solid #ef4444;
+    border-radius: 8px;
+}
+
+.time-warning i {
+    color: #ef4444;
+    font-size: 18px;
+    margin-top: 2px;
+}
+
+.time-warning h6 {
+    margin: 0 0 2px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #991b1b;
+}
+
+.time-warning p {
+    margin: 0;
+    font-size: 13px;
+    color: #b91c1c;
+}
+
+.time-warning.hidden {
+    display: none;
+}
+
+/* Tabs Section */
+.recipe-details .nav-tabs {
+    padding-bottom: 10px;
+}
+
+.nav-tabs .active {
+    color: oklch(0.646 0.222 41.116) !important;
+    border: transparent;
+    position: relative;
+}
+
+.nav-tabs .active::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 1px;
+    top: 100%;
+    left: 0;
+    background-color: oklch(0.646 0.222 41.116);
+}
+
+.nav-tabs .nav-link {
+    border: none;
+    color: oklch(0.551 0.027 264.364);
+    font-size: 12px;
+}
+
+.nav-tabs .nav-link:hover {
+    color: oklch(41.26% 0.00361 264.616);
+}
+
+/* Ingredients Section */
+.Ingredients {
+    background-color: #fffaf3;
+}
+
+.number {
+    background-color: oklch(0.646 0.222 41.116);
+    width: 15px;
+    height: 15px;
+    flex-shrink: 0;
+}
+
+/* Instructions Section */
+.Instructions .number {
+    width: 35px;
+    height: 30px;
+}
+
+/* Nutrition Section */
+.nutrition-card {
+    background-color: oklch(0.985 0.002 247.839);
+}
+
+.nutrition-icon {
+    width: 28px;
+    height: 28px;
+    font-size: 11px;
+}
+
+.n-calories {
+    background-color: oklch(0.954 0.038 75.164);
+    color: oklch(0.705 0.213 47.604);
+}
+
+.n-protein {
+    background-color: oklch(0.932 0.032 255.585);
+    color: oklch(0.623 0.214 259.815);
+}
+
+.n-carbs {
+    background-color: oklch(0.973 0.071 103.193);
+    color: oklch(0.681 0.162 75.834);
+}
+
+.n-fat {
+    background-color: oklch(0.936 0.032 17.717);
+    color: oklch(0.637 0.237 25.331);
+}
+
+.n-fiber {
+    background-color: oklch(0.962 0.044 156.743);
+    color: oklch(0.627 0.194 149.214);
+}
+
+.n-sodium {
+    background-color: oklch(0.948 0.028 342.258);
+    color: oklch(0.592 0.249 0.584);
+}
+
+/* Tips Section */
+.tip-card {
+    background-color: oklch(0.987 0.022 95.277);
+    border-left: 3px solid oklch(0.828 0.189 84.429);
+}
+
+.tip-card i {
+    font-size: 14px;
+}
+
+/* Footer Section */
+.recipe-footer {
+    background-color: white;
+    padding: 15px 0;
+    margin-top: auto;
+    flex-shrink: 0;
+    border-top: 1px solid #f1f5f9;
+}
+
+.try-btn {
+    background: linear-gradient(to right, #ff6900, #ff3030);
+    border: none;
+    display: inline-block;
+}
+
+.try-btn:hover {
+    transform: scale(1.1);
+    background:   linear-gradient(to right, #ff3300, #ff3030) ;
+}

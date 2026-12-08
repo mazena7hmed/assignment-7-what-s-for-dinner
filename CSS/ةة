@@ -1,0 +1,5 @@
+.try-btn:hover{
+transform: scale(1.1);
+    background: linear-gradient(to right, #ff6600, #ff3030);
+
+}
